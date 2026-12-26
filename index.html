@@ -12,9 +12,9 @@
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23097669'/%3E%3Cpath d='M20 5Q23 16 35 20Q23 23 20 35Q17 23 5 20Q17 16 20 5' fill='white'/%3E%3C/svg%3E"
     />
     <title>PoreLab | 포어랩</title>
-    <script type="module" crossorigin src="./assets/index-CiuKgQbH.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/three-bHE61lXT.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BxvMbX0S.css">
+    <script type="module" crossorigin src="./assets/index-BBnJCYwD.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-Bthe6YIw.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-C-ofxd2h.css">
   </head>
   <body>
     <main id="app">
@@ -43,9 +43,11 @@
       <div id="steps"></div>
       <div id="sceneUI">
         <button id="guest"></button>
-        <div id="view">
-          <button id="reset" aria-label="시점 초기화"></button
-          ><button id="zoom" aria-label="확대"></button>
+        <div id="view" role="group" aria-label="보는 거리">
+          <button id="bed" data-zoom="bed" aria-label="베드 전체">베드</button>
+          <button id="face" data-zoom="face" aria-label="얼굴 전체">얼굴</button>
+          <button id="reset" data-zoom="nose" aria-label="코 정면으로 복귀">코</button
+          ><button id="zoom" data-zoom="macro" aria-label="확대">확대</button>
         </div>
       </div>
       <div id="toast" role="status"></div>
