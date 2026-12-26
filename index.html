@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <meta name="theme-color" content="#e4f5ee" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23097669'/%3E%3Cpath d='M20 5Q23 16 35 20Q23 23 20 35Q17 23 5 20Q17 16 20 5' fill='white'/%3E%3C/svg%3E"
+    />
+    <title>PoreLab | 포어랩</title>
+    <script type="module" crossorigin src="./assets/index-CiuKgQbH.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-bHE61lXT.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BxvMbX0S.css">
+  </head>
+  <body>
+    <main id="app">
+      <div id="stage" aria-label="3D 코를 손가락으로 관리하는 게임">
+        <canvas id="skin"></canvas><canvas id="fx"></canvas>
+      </div>
+      <header>
+        <div class="logo">
+          <svg viewBox="0 0 36 36" width="33" height="33" fill="none">
+            <path
+              d="M18 3C14 10 6 17 6 23a12 12 0 0 0 24 0c0-3.6-1.9-6-4.3-9.7C21 14 20.5 18 18 23c-.3-5-4.5-8.5-8-8.5 4-.9 7-4.9 8-11.5"
+              fill="#08786e"
+            />
+            <path
+              d="M25 1c.7 5 2.5 7.4 8 8-5.5.7-7.3 3-8 8-.7-5-2.5-7.3-8-8 5.5-.6 7.3-3 8-8"
+              fill="#15ad96"
+            /></svg
+          >PoreLab
+        </div>
+        <nav>
+          <button id="album" aria-label="최근 기록"></button
+          ><button id="sound" aria-label="효과음"></button
+          ><button id="settings" aria-label="설정"></button>
+        </nav>
+      </header>
+      <div id="steps"></div>
+      <div id="sceneUI">
+        <button id="guest"></button>
+        <div id="view">
+          <button id="reset" aria-label="시점 초기화"></button
+          ><button id="zoom" aria-label="확대"></button>
+        </div>
+      </div>
+      <div id="toast" role="status"></div>
+      <div id="dock"></div>
+      <section id="result" hidden></section>
+      <dialog id="panel"></dialog>
+    </main>
+  </body>
+</html>
