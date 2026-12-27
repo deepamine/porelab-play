@@ -122,3 +122,17 @@ footer b{font-size:1.14rem;letter-spacing:-.06em;color:var(--ink);font-weight:80
   .hero .film{width:112px}
   .watch span{padding-inline:10px;font-size:13px}
 }
+.destinations{padding-top:0}
+.destinations>p{max-width:40em}
+.branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;list-style:none;gap:30px clamp(16px,2vw,28px);margin-top:clamp(26px,4vw,46px)}
+.branches a{display:block;cursor:zoom-in}
+.branches img{display:block;width:100%;aspect-ratio:1.77;object-fit:cover;border-radius:13px}
+.branches a:hover img{box-shadow:0 0 0 2px var(--teal)}
+.branches span{display:block;font-size:.93rem;line-height:1.5;margin-top:.88em;color:var(--sub)}
+.branches b{display:block;font-size:1.15rem;letter-spacing:-.045em;color:var(--ink);margin-bottom:2px}
+@media(max-width:720px){
+ .branches{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+ .branches span{font-size:.83rem;margin-top:8px}
+ .branches b{font-size:1rem}
+}
+@media(min-width:751px){.about .play{align-self:end}}
