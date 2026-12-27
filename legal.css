@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --ink: #172f3d;
+  --sub: #405966;
+  --teal: #08645d;
+  --line: #cddde1;
+  --edge: clamp(1.125rem, 5vw, 2.25rem);
+  font: 100%/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  color: var(--ink);
+  background: #fff;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  letter-spacing: -.02em;
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box }
+body, h1, h2, p, dl, dd { margin: 0 }
+body {
+  padding: env(safe-area-inset-top, 0) max(var(--edge), env(safe-area-inset-right, 0px))
+           calc(1rem + env(safe-area-inset-bottom, 0px)) max(var(--edge), env(safe-area-inset-left, 0px));
+  background: linear-gradient(#edf7f6, #fff 16rem) no-repeat;
+}
+header, main, footer { max-width: 42rem; margin-inline: auto }
+header, footer, .brand, a { display: flex; align-items: center }
+header, footer { flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; padding-block: .65rem }
+header { border-bottom: 1px solid var(--line) }
+.brand { gap: .6rem; font-weight: 760; font-size: 1.25rem; letter-spacing: -.045em }
+.brand::before {
+  content: "";
+  width: 1.55rem;
+  height: 1.55rem;
+  background: var(--teal);
+  clip-path: polygon(50% 0, 66% 34%, 100% 50%, 66% 66%, 50% 100%, 34% 66%, 0 50%, 34% 34%);
+}
+a {
+  width: fit-content;
+  min-height: 44px;
+  color: var(--teal);
+  text-underline-offset: .2em;
+  font-weight: 650;
+}
+a:focus-visible, summary:focus-visible { outline: 3px solid #993f10; outline-offset: 3px }
+a:hover, summary:hover { color: #053f3a }
+h1, h2 { line-height: 1.35; letter-spacing: -.045em; text-wrap: balance }
+h1 { font-size: clamp(1.65rem, 6.5vw, 2.35rem); margin-top: clamp(1.6rem, 6vw, 3rem) }
+h2 { font-size: 1.23rem; margin: 2rem 0 .6rem }
+p, dd { color: var(--sub) }
+p + p, dd + dt { margin-top: .85rem }
+dt, strong { font-weight: 700; color: var(--ink) }
+dt { margin-bottom: .2rem }
+.lead { margin-top: .8rem; font-size: 1.08rem; color: var(--ink) }
+.date { margin-top: .4rem; font-size: .925rem }
+details { border-top: 1px solid var(--line) }
+summary {
+  cursor: pointer;
+  color: var(--teal);
+  font-weight: 680;
+  padding-block: .9rem;
+  min-height: 48px;
+  line-height: 1.55;
+}
+details[open] { padding-bottom: 1.2rem }
+details[open] summary { padding-bottom: .45rem }
+aside { margin-top: 1.5rem; padding: 1rem 1.15rem; background: #eff6f7; border-radius: .7rem }
+footer { margin-top: 2.25rem; border-top: 1px solid var(--line) }
+.in-game .web-only { display: none }
+.in-game body { background: #fff }
+.in-game h1 { margin-top: 1rem }
+@media (prefers-contrast: more) {
+  :root { --sub: #172f3d; --line: #405966 }
+}
